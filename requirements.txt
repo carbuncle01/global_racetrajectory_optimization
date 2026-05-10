@@ -6,7 +6,9 @@ numpy>=1.23,<3
 matplotlib>=3.5,<4
 scipy>=1.8,<2
 trajectory-planning-helpers>=0.79,<0.81
-quadprog>=0.1.11,<0.2
+# trajectory-planning-helpers 0.79 pins quadprog==0.1.7.
+# Keep the same version here so pip does not hit a resolver conflict.
+quadprog==0.1.7
 
 # Required only for minimum time optimization. The tamiya pipeline initially
 # uses shortest_path/mincurv/mincurv_iqp and avoids importing the mintime stack.
